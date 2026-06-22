@@ -19,7 +19,7 @@ Aplicación de gestión de tareas desarrollada con React, TypeScript y Tailwind 
 ## Requisitos previos
 
 - Node.js 18 o superior
-- Yarn
+- NPM
 
 ## Instalación
 
