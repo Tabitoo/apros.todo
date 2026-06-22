@@ -33,13 +33,13 @@ cd apros-todo
 ### 2. Instalar dependencias
 
 ```bash
-yarn
+npm
 ```
 
 ### 3. Iniciar el servidor de desarrollo
 
 ```bash
-yarn dev
+npm dev
 ```
 
 Abrí el navegador en `http://localhost:5173`
